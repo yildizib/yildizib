@@ -21,4 +21,4 @@ I currently help organizations — mostly through **Think & Solve Different Solu
 **Currently:** working toward AWS Certified Solutions Architect – Associate, iSAQB CPSA-F, and PSM I.
 
 ---
-📫 [LinkedIn](https://linkedin.com/in/yildizib) · [Portfolio](https://ibrahimyildiz.dev) · [Blog](https://ibrahimyildiz.dev)
+📫 [LinkedIn](https://linkedin.com/in/yildizib)  · [Blog](https://ibrahimyildiz.dev)
