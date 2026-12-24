@@ -1,24 +1,28 @@
 # Hi, I'm Ibrahim 👋
 
-**Principal Architect & Enterprise Java Consultant** | Legacy Modernization · Microservices · Cloud-Readiness
-📍 Dubai, UAE / Aydın, Turkey
+**Hands-on Software Engineer & Architect** | Java, Spring Boot, Microservices | AI Code Review · Architecture Assessment  
+📍 Aydın, Türkiye · Dubai, UAE
+
+I have more than 20 years of experience and I'm still in the code every day: legacy-to-microservices migrations, high-volume data flows and performance problems in e-commerce, payments, telecom, CDN and insurance.
+
+AI writes code fast. The harder question is whether you can trust it in production. That is what I work on at **Think & Solve**, the company I founded.
+
+## Open source
+- [devflow (dev-workflow-kit)](https://ibrahimyildiz.dev/dev-workflow-kit/) – idea to release with an AI agent; done only when a test proves it (Rust)
+- [ai-dev-kit](https://ibrahimyildiz.dev/ai-dev-kit/) – memory, code navigation and task tracking for AI agents, one command (Bash, TypeScript)
+- [ArchSpec](https://ibrahimyildiz.dev/archspec/) – architecture as code, checked against the source (Python, experimental)
+- [Codomain](https://ibrahimyildiz.dev/codomain/) – publishing layer for AI-built websites (design stage)
+- MirrorLine – forwards calls, SMS and notifications between your Android phones (Flutter, in development)
+
+## How I can help
+AI code review · architecture assessment · hands-on development and POCs · training (Java, Spring, AI at work)
 
 ---
 
-For 20+ years I've worked inside large-scale enterprise systems — insurance, e-commerce, CDN, telecom — and I still get genuine satisfaction from opening up a system and asking *"why does this actually work the way it does?"* That question has taken me from re-architecting monoliths into microservices to designing distributed log pipelines processing a terabyte of data a day.
+## 🇹🇷 Türkçe
+20 yılı aşkın deneyimiyle hâlâ her gün kodun içinde olan bir yazılım mühendisi ve mimarım. E-ticaret, ödeme, telekom, CDN ve sigorta projelerinde legacy sistemlerden mikroservise geçiş, yüksek hacimli veri akışı ve performans sorunları üzerinde çalıştım.
 
-At the core, I'm a problem solver. I'm drawn to math, to engineering detail, to the process of turning something complex into something clear and workable — whether that's untangling a legacy system with a Strangler-pattern migration, or sitting down to learn something new from scratch. Right now that's AWS cloud architecture, on my way to the Solutions Architect Associate certification.
-
-I currently help organizations — mostly through **Think & Solve Different Solutions**, my Dubai-based consultancy — accelerate their architectural maturity and cloud-readiness. But I care less about titles than about building things that hold up and continuing to learn. These repositories carry the trace of that curiosity.
-
-**What I bring to the table:**
-- 🏗️ Deep expertise in Enterprise Java, Spring Boot, and microservices architecture
-- 🔄 A proven track record of low-risk legacy-to-microservices migrations
-- 📊 Experience with high-volume distributed systems and near-real-time data pipelines
-- 🎓 Technical mentoring — helping engineering teams level up, not just ship code
-- 🧠 A generalist's instinct for connecting technical decisions to business outcomes
-
-**Currently:** working toward AWS Certified Solutions Architect – Associate, iSAQB CPSA-F, and PSM I.
+Bugün AI hızlı kod yazıyor. Zor olan soru, o koda canlıda güvenip güvenemeyeceğiniz. Kurucusu olduğum Think & Solve'da bunun üzerine çalışıyorum: AI kod incelemesi, mimari değerlendirme, geliştirme/POC ve eğitim.
 
 ---
-📫 [LinkedIn](https://linkedin.com/in/yildizib)  · [Blog](https://ibrahimyildiz.dev)
+📫 [LinkedIn](https://linkedin.com/in/yildizib) · [ibrahimyildiz.dev](https://ibrahimyildiz.dev)
